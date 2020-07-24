@@ -15,5 +15,7 @@ Example:
 }
 ```
 
-`**sanityPenalty**` determines the amount of sanity removed after consuming the item (can be negative to add sanity instead).
-`**decreasesSanityCap**` if `true` will decrease the user's sanity cap **once**.
+**`sanityPenalty`** determines the amount of sanity removed after consuming the item (can be negative to add sanity instead).
+**`decreasesSanityCap`** if `true` will decrease the user's sanity cap **once** (default false).
+**`withShock`** if true, will apply "shock", preventing further sanity decrease until it fades (default false).
+**`inducer`** the item ingredient inducing the sanity decrease, can be a tag.
