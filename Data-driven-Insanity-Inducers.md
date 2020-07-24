@@ -14,3 +14,6 @@ Example:
   }
 }
 ```
+
+`**sanityPenalty**` determines the amount of sanity removed after consuming the item (can be negative to add sanity instead).
+`**decreasesSanityCap**` if `true` will decrease the user's sanity cap **once**.
