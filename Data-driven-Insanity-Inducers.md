@@ -2,7 +2,7 @@ Miskatonic Mysteries allows datapack-creators to add insanity-inducing items to 
 
 Sanity inducers use the type `miskatonicmysteries:insanity_inducer`.
 
-Example:
+Example, this will cause apples to decrease the eater's sanity by 10 each time they're eaten, because they're so insanely good:
 ```
 {
   "type": "miskatonicmysteries:insanity_inducer",
