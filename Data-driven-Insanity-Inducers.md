@@ -3,7 +3,7 @@ Miskatonic Mysteries allows datapack-creators to add insanity-inducing items to 
 Sanity inducers use the type `miskatonicmysteries:insanity_inducer`.
 
 Example:
-`
+```
 {
   "type": "miskatonicmysteries:insanity_inducer",
   "sanityPenalty": 10,
@@ -13,4 +13,4 @@ Example:
       "item": "minecraft:apple"
   }
 }
-`
+```
