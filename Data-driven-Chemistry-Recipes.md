@@ -28,3 +28,9 @@ Have an example:
 
 This is the standard recipe for Laudanum. It takes 2 Poppies, 2 Sugar and Wheat to create two potential Laudanum items.
 
+**`ingredients`** are the items needed to create the `outputs`, all written in a json array. There may be 5 ingredients at max, and ingredients may be described as tags.
+
+**`color`** the color of the smoke particles that will display after the recipe is completed, in a decimal color code (default 0 (black)).
+
+**`output`** the output of the recipe, described as potential item objects in an array, where `in` is the item (ingredient) consumed to create `out` (item stack). There may be up to 3 output potential items.
+
