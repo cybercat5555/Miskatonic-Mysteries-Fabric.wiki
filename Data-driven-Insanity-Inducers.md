@@ -1,4 +1,4 @@
-Miskatonic Mysteries allows datapack-creators to add insanity-inducing items to this mod! These items have to be "usable" (like a bow, food, or potions) and will modify the user's sanity after finishing using them (i.e. after eating the food item).
+Miskatonic Mysteries allows datapack-creators to add insanity-inducing items to this mod! These items have to be "usable" (like food, or potions) and will modify the user's sanity after finishing using them (i.e. after eating the food item). Do note that items that are "used" when technically stopping their using process (like bows, for example) are not supported.
 
 Sanity inducers use the type `miskatonicmysteries:insanity_inducer`.
 
