@@ -4,5 +4,6 @@ To add MM-specific content, create a sub-folder called `miskatonicmysteries` in 
 As of now, data-driven contents includes:
 * [Chemistry Recipes](https://github.com/cybercat5555/Miskatonic-Mysteries-Fabric/wiki/Data-driven-Chemistry-Recipes) (`recipes`)
 * [Insanity Inducers](https://github.com/cybercat5555/Miskatonic-Mysteries-Fabric/wiki/Data-driven-Insanity-Inducers) (`miskatonicmysteries`)
+* [Insanity Events](https://github.com/cybercat5555/Miskatonic-Mysteries-Fabric/wiki/Data-driven-Insanity-Events) (`miskatonicmysteries` and `functions`)
 
 
