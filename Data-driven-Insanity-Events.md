@@ -7,4 +7,4 @@ Have an example:(the file is called wyrd_event.json)
   "baseChance": 0.8,
   "insanityThreshold": 700,
   "function": "mm_test:wyrd_effect"
-}```
+}
