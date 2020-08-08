@@ -21,4 +21,6 @@ Example, this will cause apples to decrease the eater's sanity by 10 each time t
 
 **`withShock`** if true, will apply "shock", preventing some insanity inducers until it fades (default false).
 
+**`ignoreFactors`** if true, will ignore shock or other effects that normally prevent sanity decrease.
+
 **`inducer`** the item ingredient inducing the sanity decrease, can be a tag.
