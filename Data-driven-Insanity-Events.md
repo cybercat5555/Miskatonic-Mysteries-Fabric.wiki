@@ -28,3 +28,5 @@ effect give @p minecraft:nausea
 ## Some Information on Insanity Event Selection
 Insanity Events are selected from a List (or, technically, a Map) of all existing Insanity Events. These are filtered by their insanityThreshold value, so only those that have a value greater than or equal to the player's sanity can occur. 
 Out of these possible events, one is randomly selected. If it does occur, based on the baseChance, it will be executed. Otherwise, the process is repeated n times, until it is successful. Here, n is the amount of tries defined in the Config (default: 3).
+
+Also, the cap for sanity is 1000.
