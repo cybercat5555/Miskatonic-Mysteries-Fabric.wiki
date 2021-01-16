@@ -6,7 +6,7 @@ Generally speaking, a Rite is cast as follows:
 3. Results, here a function being executed. All Ingredients are consumed.
 4. Aftermath: based on a specified percentage, Investigators may spawn.
 
-The following example-Rite will apply Hunger to entities in a 15 block radius while ticking, until it finally applies Blindness to all.
+The following example-Rite will apply Hunger to all entities while ticking, until it finally applies Blindness.
 Since this is incredibly suspicious, the chance for Investigators to possibly spawn is 100% (note that this is usually only reserved for high-tier rites).
 ```
 {
@@ -23,10 +23,14 @@ Since this is incredibly suspicious, the chance for Investigators to possibly sp
 ```
 **`ingredients`** Self explanatory, expects up to 8.
 
-**`tick`** mandatory function, executed every tick of a Rite.
+**`tick`** mandatory function, executed every tick of a Rite. 
+In this example: 
+`effect give @a minecraft:hunger 5 1`
 
 **`duration`** how long the Rite will take, in ticks (default 100 ticks).
 
 **`result`** another mandatory function, executed once at the end.
+In this example: 
+`effect give @a minecraft:blindness 1000`
 
 **`investigatorChance`** the chance for an "Investigator-check" to happen after the Rite has been successfully executed.
