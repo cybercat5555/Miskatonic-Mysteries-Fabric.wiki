@@ -33,4 +33,4 @@ In this example:
 In this example: 
 `effect give @a minecraft:blindness 1000`
 
-**`investigatorChance`** the chance for an "Investigator-check" to happen after the Rite has been successfully executed.
+**`investigatorChance`** the chance for an "Investigator-check" to happen after the Rite has been successfully executed (default 25%).
