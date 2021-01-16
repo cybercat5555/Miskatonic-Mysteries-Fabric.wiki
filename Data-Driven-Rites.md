@@ -1,30 +1,32 @@
 Simple Rites can be added under the type `miskatonicmysteries:rite`. Do note that this does not allow changing existing rites (which are hardcoded).
 
 Generally speaking, a Rite is cast as follows:
-1. Up to 8 Ingredients are put into the Octagram (technically optional code wise, but mandatory for data-driven Rites)
-2. The Octagram ticks until the Rite counts as finished, which is usually after a **tick count** has been passed
-3. Results, here a function being executed. All Ingredients are consumed
-4. Aftermath: based on a specified percentage, Investigators may spawn
+1. Up to 8 Ingredients are put into the Octagram (technically optional code wise, but mandatory for data-driven Rites).
+2. The Octagram ticks until the Rite counts as finished, which is usually after a **tick count** has been passed.
+3. Results, here a function being executed. All Ingredients are consumed.
+4. Aftermath: based on a specified percentage, Investigators may spawn.
 
-The following example-Rite will apply Hunger to entities in a 15 block radius:
+The following example-Rite will apply Hunger to entities in a 15 block radius while ticking, until it finally applies Blindness to all.
+Since this is incredibly suspicious, the chance for Investigators to possibly spawn is 100% (note that this is usually only reserved for high-tier rites).
 ```
 {
-  "type": "miskatonicmysteries:insanity_inducer",
-  "sanityPenalty": 10,
-  "decreasesSanityCap": false,
-  "withShock": false,
-  "inducer": {
-      "item": "minecraft:apple"
-  }
+  "type": "miskatonicmysteries:rite",
+  "ingredients": [
+    {"item": "miskatonicmysteries:infested_wheat"},
+    {"item": "minecraft:ghast_tear"},
+    {"item": "minecraft:coal"}
+  ],
+  "tick": "miskatonicmysteries:misery_tick",
+  "investigatorChance": 1,
+  "result": "miskatonicmysteries:misery_business"
 }
 ```
+**`ingredients`** Self explanatory, expects up to 8.
 
-**`sanityPenalty`** determines the amount of sanity removed after consuming the item (can be negative to add sanity instead).
+**`tick`** mandatory function, executed every tick of a Rite.
 
-**`decreasesSanityCap`** if `true` will decrease the user's sanity cap **once** (default false).
+**`duration`** how long the Rite will take, in ticks (default 100 ticks).
 
-**`withShock`** if true, will apply "shock", preventing some insanity inducers until it fades (default false).
+**`result`** another mandatory function, executed once at the end.
 
-**`ignoreFactors`** if true, will ignore shock or other effects that normally prevent sanity decrease (default false).
-
-**`inducer`** the item ingredient inducing the sanity decrease, can be a tag.
+**`investigatorChance`** the chance for an "Investigator-check" to happen after the Rite has been successfully executed.
