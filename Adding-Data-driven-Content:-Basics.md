@@ -5,5 +5,8 @@ As of now, data-driven contents includes:
 * [Chemistry Recipes](https://github.com/cybercat5555/Miskatonic-Mysteries-Fabric/wiki/Data-driven-Chemistry-Recipes) (`recipes`)
 * [Insanity Inducers](https://github.com/cybercat5555/Miskatonic-Mysteries-Fabric/wiki/Data-driven-Insanity-Inducers) (`miskatonicmysteries`)
 * [Insanity Events](https://github.com/cybercat5555/Miskatonic-Mysteries-Fabric/wiki/Data-driven-Insanity-Events) (`miskatonicmysteries` and `functions`)
+* [Rites](https://github.com/cybercat5555/Miskatonic-Mysteries-Fabric/wiki/Data-driven-Rites) (`miskatonicmysteries` and `functions`)
+
+Note that with the exception of Chemistry Recipes, most data-driven content is registered in standard registries, which freeze on runtime. This means /reload won't work on them (you can however manipulate the according function files) 
 
 
